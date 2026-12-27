@@ -1,0 +1,8 @@
+position,raw_top1_percent,conditional_10way_top1_percent,trainable_se_params
+baseline,60.8,98.3,0
+input,61.7,99.2,31
+pool1,64.2,98.3,580
+pool2,57.5,97.5,2184
+pool3,61.7,96.7,8464
+pool4,64.2,98.3,33312
+pool5,59.2,95.8,33312
