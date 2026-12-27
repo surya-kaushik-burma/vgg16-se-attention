@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+assignment3_results/
+*.keras
+*.h5
+*.tgz
